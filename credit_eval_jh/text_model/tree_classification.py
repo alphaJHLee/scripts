@@ -1,7 +1,4 @@
 
-import os,sys
-os.chdir(r'C:\Users\ljho0\OneDrive\바탕 화면\github_jh\credit_eval_jh(앤톡)\text_model')
-sys.path.append(os.getcwd())
 from classification_torch import news_classification_model, news_dataset, collate_fn, base_model, batch_to_device
 import torch
 from torch.utils.data import DataLoader
